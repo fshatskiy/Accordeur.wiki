@@ -6,12 +6,12 @@ que ...
 ## Un peu de théorie
 Chaque corde de la guitare possède sa propre longueur d'onde. Celle-ci représente une vibration de fréquence donnée qui va générer, par amplification dans la caisse de résonance de la guitare, la note de musique qui lui correspond.
 Ainsi, en cherchant un peu sur internet les différentes fréquences de base générées par chaque corde doivent être :
-1. Mi aigu = 82.4 Hz
+1. Mi grave = 82.4 Hz
 2. La = 110 Hz
 3. Ré = 146.8 Hz
 4. Sol = 196 Hz
 5. Si = 246.9 Hz
-6. Mi grave = 329.6 Hz
+6. Mi aigu = 329.6 Hz
 
 Sachant qu'il faut une fréquence de référence pour accorder une guitare, nous avons choisi d'utiliser 440Hz comme référence. Donc il faut régler notre accordeur vis à vis.
 Voir : ([Comment accorder une guitare](https://www.jegratte.com/accorder-sa-guitare)
