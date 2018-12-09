@@ -26,7 +26,7 @@ L’objectif consiste à accorder la guitare afin que les fréquences générée
 3. Afficher la fréquence mesurée
 
 
-### Travail à effectuer
+#  Travail à effectuer
 ## Analyse technique
 * l’analyse spectral du signal sonore
 * Expliquer le choix des librairies et à quoi elles servent
