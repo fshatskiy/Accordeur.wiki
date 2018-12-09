@@ -25,8 +25,12 @@ L’objectif consiste à accorder la guitare afin que les fréquences générée
 2. Parvenir à analyser la fréquence du signal sonore
 3. Afficher la fréquence mesurée
 
-## Travail à effectuer
-* une interface graphique pratique pour l’utilisateur
-* un morceau de code pour l’enregistrement
+### Travail à effectuer
+## Analyse technique
 * l’analyse spectral du signal sonore
-* incorporer le programme dans l’interface graphique
+* Expliquer le choix des librairies et à quoi elles servent
+* Problèmes rencontrés
+* Amélioration du programme
+* Commenter le code
+* Pouvoir expliquer les fonctions du  code : fft, plot, pyaudio,...
+Lien très utile au niveau présentation technique : http://damienvivet.pagesperso-orange.fr/cours/ibats_math/projet1_accordeur.pdf?fbclid=IwAR0YPqG-oUdvO5cmQbO4SiY7yZwSJu4LpBjTLrhc09jm01gHtXgWCfmXu4Y
